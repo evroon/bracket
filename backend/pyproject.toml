@@ -28,7 +28,7 @@ dependencies = [
     "starlette==1.10.0",
     "types-aiofiles==25.1.0.20251011",
     "types-passlib==1.7.7.20241221",
-    "types-simplejson==4.2.0.20261006",
+    "types-simplejson==4.3.0.20261112",
     "uvicorn==0.54.0",
 ]
 
