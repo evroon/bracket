@@ -45,3 +45,14 @@ Optional:
 There's a few ways to run Bracket (frontend and backend) in production, such as via docker-compose
 and Nomad. The frontend can also be deployed to a cloud service like Vercel. See the other pages in
 this category for more details per platform.
+
+### Single-server HTTPS deployment
+
+Run the frontend, API, and PostgreSQL on the same server. Route HTTPS requests for `/` to the
+frontend and `/api/` to the backend. Strip the `/api` prefix when forwarding to the backend, and
+keep PostgreSQL on the internal Docker network. Set the frontend API URL and backend `BASE_URL` to
+`https://your-site.com/api`, and set `CORS_ORIGINS` to `https://your-site.com`.
+
+[Deploy Bracket on Weeny Cloud](https://weeny.cloud/deploy/bracket) for a private HTTPS address
+and a generated administrator password. See the
+[setup guide](https://weeny.cloud/recipes/bracket) for password retrieval and backups.
