@@ -29,7 +29,7 @@ dependencies = [
     "types-aiofiles==25.1.0.20251011",
     "types-passlib==1.7.7.20241221",
     "types-simplejson==4.3.0.20261112",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
 ]
 
 [tool.pytest.ini_options]
