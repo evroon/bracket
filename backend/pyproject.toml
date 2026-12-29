@@ -16,7 +16,7 @@ dependencies = [
     "gunicorn==27.0.1",
     "heliclockter==3.0.1",
     "parameterized==0.9.0",
-    "passlib==1.7.4",
+    "passlib==1.9.5",
     "pydantic==2.14.3",
     "pydantic_settings==2.16.0",
     "pyjwt==2.15.0",
